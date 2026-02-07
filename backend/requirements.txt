@@ -1,0 +1,7 @@
+# Python 3.9+ required
+# FastAPI with standard dependencies (includes Starlette, Pydantic, Uvicorn, etc.)
+# https://fastapi.tiangolo.com/#installation
+fastapi[standard]
+httpx
+python-dotenv
+google-generativeai
